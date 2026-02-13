@@ -1,0 +1,16 @@
+CREATE DATABASE IKF_Assignment_DB;
+GO
+USE IKF_Assignment_DB;
+GO
+CREATE TABLE Items (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Name NVARCHAR(100) NOT NULL,
+    Description NVARCHAR(MAX) NULL,
+    Category NVARCHAR(50) NOT NULL,
+    CreatedAt DATETIME2 NOT NULL DEFAULT GETUTCDATE()
+);
+GO
+-- Indexes for performance
+CREATE NONCLUSTERED INDEX IX_Items_Category_CreatedAt ON Items (Category, CreatedAt) INCLUDE (Name); 
+CREATE NONCLUSTERED INDEX IX_Items_Name ON Items (Name);
+GO

@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="DataSeeder/DataSeeder.csproj" />
+  <Project Path="SearchApi/SearchApi.csproj" />
+</Solution>
